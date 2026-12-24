@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "path": "/jc3248-photo-frame/firmware.bin",
-  "notes": "Initial release with Google Drive frame, Home thumbnail, Weather, QR Setup, and OTA"
+  "notes": "Add Weather City selector in Settings (saved in Preferences)"
 }
